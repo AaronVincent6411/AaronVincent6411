@@ -27,7 +27,7 @@
  
  <h2 align="center">
 <!-- <img src="https://img.shields.io/badge/-1-blue?style=plastic" width = "28" height = "28" /> -->
- <img src="https://img.shields.io/badge/Lead Developer Proxus-EC3750.svg?&style=for-the-badge" />
+ <img src="https://img.shields.io/badge/SSK Maker Fellow Kerala Startup Mission-EC3750.svg?&style=for-the-badge" />
  </h2>
 
 <h3 align="center">
