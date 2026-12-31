@@ -1,40 +1,38 @@
 <h1 align='center'>
-  Hello all, I'm Aaron P Laju <img src="https://drive.google.com/uc?export=view&id=1Vf3zPF9eIy9SfxC9Y26VpOLyl9dUbAJJ" align="center" width="80" height="80" />
+  Hello all, I'm Aaron P Laju <img src="https://drive.google.com/uc?export=view&id=193r1FY4-6m1gpOdltcO1z9JNo7zN_gI0" align="center" width="80" height="80" />
 </h1>
 
 <h4 align='center'>
-  A student, developer and a poster designer 👨‍💻
+  A developer and a designer 👨‍💻
 </h4>
 
 
 <h3 align="center">
   Education
- </h3>
+</h3>
 
 <h2 align="center">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
- <img src="https://img.shields.io/badge/Course-blue.svg?&style=for-the-badge" /> <img src="https://img.shields.io/badge/Computer Science (AI)-white.svg?&style=for-the-badge" /> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  
- <img src="https://img.shields.io/badge/College-blue.svg?&style=for-the-badge" /> <img src="https://img.shields.io/badge/Adi Shankara Institute Of Engineering and Technology, Kalady-white.svg?&style=for-the-badge&logo=Adi%20Shankara&logoColor=white" />
- </h2>
- 
- <h3 align="center">
-  Present Positions
- </h3>
- 
- <h2 align="center">
-<!-- <img src="https://img.shields.io/badge/-1-blue?style=plastic" width = "28" height = "28" /> -->
- <img src="https://img.shields.io/badge/SSK Maker Fellow Kerala Startup Mission-EC3750.svg?&style=for-the-badge" />
- </h2>
+<img src="https://img.shields.io/badge/B.Tech-0071C5.svg?&style=for-the-badge" /> 
+<img src="https://img.shields.io/badge/Computer Science (AI)-white.svg?&style=for-the-badge" /> 
+</h2>
+
+<h3 align="center">
+  Current Position
+</h3>
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/AI%20Technical%20Consultant-IBM-1261A0.svg?&style=for-the-badge&logo=ibm&logoColor=white&labelColor=white" />
+</h2>
+
+<h3 align="center"> Experience </h3>
+
+<h2 align="center"> <img src="https://img.shields.io/badge/SSK%20Maker%20Eco System%20Fellow-Kerala%20Startup%20Mission-EC3750.svg?&style=for-the-badge&labelColor=white" /> </h2>
 
 <h3 align="center">
   Basic Programming languages and Frameworks
- </h3>
- 
- <h2>
+</h3>
+
+<h2>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
 &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
@@ -50,7 +48,16 @@
   <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" />
 &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
- </h2>
+&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/langgraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/fastapi-109989?style=for-the-badge&logo=FASTAPI&logoColor=white" />
+&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" />
+&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+</h2>
+
  <h3 align="center">
   Interested Fields
  </h3>
